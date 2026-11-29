@@ -44,6 +44,11 @@
 ![Firebase](https://img.shields.io/badge/Firebase-171717?style=flat-square&logo=firebase&logoColor=white)
 ![Android Studio](https://img.shields.io/badge/Android_Studio-171717?style=flat-square&logo=androidstudio&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-171717?style=flat-square&logo=jupyter&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-171717?style=flat-square&logo=streamlit&logoColor=white)
+![Scapy](https://img.shields.io/badge/Scapy-171717?style=flat-square)
+![Pytest](https://img.shields.io/badge/Pytest-171717?style=flat-square&logo=pytest&logoColor=white)
+![Ruff](https://img.shields.io/badge/Ruff-171717?style=flat-square&logo=ruff&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-171717?style=flat-square&logo=githubactions&logoColor=white)
 
 ---
 
