@@ -38,6 +38,7 @@
 ![NumPy](https://img.shields.io/badge/NumPy-171717?style=flat-square&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-171717?style=flat-square&logo=pandas&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-171717?style=flat-square)
+![Plotly](https://img.shields.io/badge/Plotly-171717?style=flat-square&logo=plotly&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-171717?style=flat-square&logo=vite&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-171717?style=flat-square&logo=docker&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-171717?style=flat-square&logo=firebase&logoColor=white)
