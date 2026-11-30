@@ -6,12 +6,6 @@ on:
 
   workflow_dispatch:
 
-  push:
-    branches:
-      - redesign/terminal-profile
-    paths:
-      - ".github/workflows/update-stats.yml"
-
 permissions:
   contents: write
 
