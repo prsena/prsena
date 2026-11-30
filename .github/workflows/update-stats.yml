@@ -1,0 +1,66 @@
+name: Update GitHub Statistics
+
+on:
+  schedule:
+    - cron: "0 8 * * *"
+
+  workflow_dispatch:
+
+  push:
+    branches:
+      - redesign/terminal-profile
+    paths:
+      - ".github/workflows/update-stats.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile-stats-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  update-stats:
+    name: Fetch and Render Statistics
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+
+      - name: Fetch GitHub statistics
+        env:
+          GITHUB_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN }}
+        run: python scripts/fetch_stats.py
+
+      - name: Render statistics dashboard
+        run: python scripts/render_stats.py
+
+      - name: Configure Git identity
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Commit and push updated statistics
+        run: |
+          git add assets/stats/github-stats.json
+          git add assets/stats/github-stats.svg
+
+          if git diff --cached --quiet; then
+            echo "No statistics changes detected."
+          else
+            git commit -m "chore: update GitHub profile statistics"
+            git push origin HEAD:"${GITHUB_REF_NAME}"
+          fi
