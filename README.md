@@ -27,7 +27,7 @@
 
 <div align="center">
   <img src="assets/socials/header.svg" width="100%" alt="Social links" />
-  <a href="https://www.linkedin.com/in/princess-sena-526156299/"><img src="assets/socials/linkedin.svg" width="50%" alt="LinkedIn" /></a><a href="https://github.com/prsena"><img src="assets/socials/github.svg" width="50%" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/princess-sena-526156299/"><img src="assets/socials/linkedin.svg" width="49.5%" alt="LinkedIn" /></a><a href="https://github.com/prsena"><img src="assets/socials/github.svg" width="50%" alt="GitHub" /></a>
 </div>
 
 ---
