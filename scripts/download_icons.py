@@ -116,6 +116,11 @@ def main() -> None:
 
     technologies = load_technologies()
 
+    technologies.extend([
+        {"name": "LinkedIn", "icon": "linkedin"},
+        {"name": "GitHub", "icon": "github"},
+    ])
+
     downloaded = 0
     pending = 0
     failed = 0
