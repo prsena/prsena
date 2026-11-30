@@ -1,0 +1,57 @@
+categories:
+  - name: programming languages
+    technologies:
+      - name: Python
+        icon: python
+      - name: C
+        icon: c
+      - name: Java
+        icon: java
+      - name: Kotlin
+        icon: kotlin
+      - name: JavaScript
+        icon: javascript
+      - name: TypeScript
+        icon: typescript
+
+  - name: ui & app development
+    technologies:
+      - name: React
+        icon: react
+      - name: Material UI
+        icon: materialui
+      - name: Jetpack Compose
+        icon: jetpackcompose
+      - name: Streamlit
+        icon: streamlit
+
+  - name: data science & analytics
+    technologies:
+      - name: NumPy
+        icon: numpy
+      - name: Pandas
+        icon: pandas
+      - name: Matplotlib
+        icon: matplotlib
+      - name: Plotly
+        icon: plotly
+      - name: Jupyter
+        icon: jupyter
+
+  - name: platforms & devops
+    technologies:
+      - name: Docker
+        icon: docker
+      - name: Firebase
+        icon: firebase
+      - name: GitHub Actions
+        icon: githubactions
+
+  - name: development & testing
+    technologies:
+      - name: Vite
+        icon: vitejs
+      - name: Android Studio
+        icon: androidstudio
+      - name: Pytest
+        icon: pytest
