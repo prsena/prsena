@@ -22,17 +22,10 @@
 
 ---
 
-### ◈ My GitHub Stats
-
 <div align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=prsena&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=FFFFFF"
-    alt="Princess's GitHub statistics"
-    height="170"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=prsena&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=FFFFFF"
-    alt="Princess's most used languages"
-    height="170"
+    src="assets/stats/github-stats.svg"
+    width="100%"
+    alt="GitHub activity and programming language statistics"
   />
 </div>
