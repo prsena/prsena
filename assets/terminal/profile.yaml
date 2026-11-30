@@ -1,0 +1,23 @@
+profile:
+  name: princess sena
+  role: cs student
+  career_goal: cloud & security engineer
+
+  interests:
+    - cloud computing
+    - cybersecurity
+    - software development
+
+  currently_learning:
+    - aws
+    - linux
+    - networking
+    - security fundamentals
+
+  hobbies:
+    - anime & manga
+    - cafe hopping
+    - gaming
+    - watching cat videos
+
+  status: learning...
