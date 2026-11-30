@@ -38,6 +38,7 @@ HEADER_HEIGHT = 44
 FOOTER_HEIGHT = 84
 
 CARD_WIDTH = (WIDTH - 2 * PADDING - GAP) // 2
+CARD_CANVAS_WIDTH = WIDTH // 2
 CARD_HEIGHT = 64
 CARD_RADIUS = 6
 CARD_PADDING = 16
@@ -185,13 +186,19 @@ def render_social_icon(root: ET.Element, icon: str, x: float, y: float) -> None:
 
 def render_social_card(social: dict) -> ET.Element:
     """
-    Render an individual social platform card.
+    Render a social card with aligned canvas spacing.
     """
 
     name = social["name"]
 
+    card_x = (
+        PADDING
+        if name == "linkedin"
+        else GAP // 2
+    )
+
     root = create_canvas(
-        CARD_WIDTH,
+        CARD_CANVAS_WIDTH,
         CARD_HEIGHT,
         f"Visit my {name} profile",
     )
@@ -200,7 +207,7 @@ def render_social_card(social: dict) -> ET.Element:
         svg_element(
             "rect",
             {
-                "x": "0.5",
+                "x": str(card_x + 0.5),
                 "y": "0.5",
                 "width": str(CARD_WIDTH - 1),
                 "height": str(CARD_HEIGHT - 1),
@@ -217,20 +224,20 @@ def render_social_card(social: dict) -> ET.Element:
     render_social_icon(
         root,
         icon=social["icon"],
-        x=CARD_PADDING,
+        x=card_x + CARD_PADDING,
         y=icon_y,
     )
 
     render_text(
         root,
         name,
-        x=CARD_PADDING + ICON_SIZE + 14,
+        x=card_x + CARD_PADDING + ICON_SIZE + 14,
         y=(CARD_HEIGHT + LABEL_FONT_SIZE) / 2 - 2,
     )
 
     render_external_link(
         root,
-        x=CARD_WIDTH - CARD_PADDING - 16,
+        x=card_x + CARD_WIDTH - CARD_PADDING - 16,
         y=(CARD_HEIGHT - 16) / 2,
     )
 
@@ -365,6 +372,7 @@ def main() -> None:
     print("----------------------")
     print(f"Canvas width: {WIDTH}")
     print(f"Card width: {CARD_WIDTH}")
+    print(f"Card canvas width: {CARD_CANVAS_WIDTH}")
     print(f"Card height: {CARD_HEIGHT}")
     print(f"Card gap: {GAP}")
     print(f"Social platforms: {len(SOCIALS)}")
