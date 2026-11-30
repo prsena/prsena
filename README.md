@@ -1,23 +1,7 @@
 <div align="center">
-  <img src="assets/github-banner.png" alt="Black-and-white manga-style night scene with cherry blossoms, a coding laptop, a cat, and a cozy desk" width="100%" />
-
-<h1 align="center">Hi, I'm Princess! ♡</h1>
-
-<p align="center">
-  <b>Aspiring Cloud & Security Engineer</b><br>
-  CS Student • Software Engineering • Cloud Computing • Cybersecurity
-</p>
-
+  <img src="./assets/terminal/hero.svg" width="100%" alt="Terminal profile" />
+  <img src="./assets/terminal/tagline.svg" width="100%" alt="Student by day, developer by night." />
 </div>
-
----
-
-### ☾ About Me
-
-- ☁️ **Exploring:** AWS, cloud infrastructure, networking & security
-- 💻 **Also love:** Software development and hands-on projects
-- 📚 **Learning next:** More Linux, infrastructure automation & security fundamentals
-- 🌸 **Off-screen:** Manga, anime, games, books & cafe hopping
  
 ---
 
@@ -53,6 +37,7 @@
 ---
 
 ### ☆ Connect With Me
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/princess-sena-526156299/)
 [![GitHub](https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/prsena)
 
@@ -72,4 +57,3 @@
     height="170"
   />
 </div>
-
