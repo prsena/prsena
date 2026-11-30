@@ -1,6 +1,7 @@
 profile:
   name: princess sena
-  role: aspiring cloud & security engineer
+  role: cs student
+  career_goal: cloud & security engineer
 
   interests:
     - cloud computing
@@ -17,5 +18,6 @@ profile:
     - anime & manga
     - cafe hopping
     - gaming
+    - watching cat videos
 
   status: learning...
