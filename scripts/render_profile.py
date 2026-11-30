@@ -16,8 +16,11 @@ OUTPUT = ROOT / "assets" / "terminal" / "profile.svg"
 FONT_FAMILY = "monospace"
 FONT_SIZE = 14
 CHAR_WIDTH = 8.4
-LINE_HEIGHT = 22
-PADDING = 24
+LINE_HEIGHT = 19
+PADDING = 12
+
+GUTTER_WIDTH = 32
+LINE_NUMBER_COLOUR = "#6E7681"
 
 BACKGROUND_COLOUR = "#0D1117"
 KEY_COLOUR = "#9CB7D8"
@@ -56,13 +59,18 @@ def load_profile() -> list[str]:
 
 def get_canvas_size(lines: list[str]) -> tuple[int, int]:
     """
-    Calculate SVG dimensions based on profile content.
+    Calculate SVG dimensions, including the line number gutter.
     """
 
     columns = max(len(line) for line in lines)
     rows = len(lines)
 
-    width = round(columns * CHAR_WIDTH + PADDING * 2)
+    width = round(
+        columns * CHAR_WIDTH
+        + PADDING * 2
+        + GUTTER_WIDTH
+    )
+
     height = rows * LINE_HEIGHT + PADDING * 2
 
     return width, height
@@ -138,10 +146,23 @@ def render_svg(lines: list[str], width: int, height: int) -> str:
     for index, line in enumerate(lines):
         y = PADDING + FONT_SIZE + index * LINE_HEIGHT
 
+        # Editor line number
+        elements.append(
+            f'<text '
+            f'x="{PADDING + GUTTER_WIDTH - 10}" '
+            f'y="{y}" '
+            f'text-anchor="end" '
+            f'fill="{LINE_NUMBER_COLOUR}">'
+            f'{index + 1}</text>'
+        )
+
+        # Syntax-highlighted YAML content
         content = highlight_line(line)
 
         elements.append(
-            f'<text x="{PADDING}" y="{y}" '
+            f'<text '
+            f'x="{PADDING + GUTTER_WIDTH}" '
+            f'y="{y}" '
             f'xml:space="preserve">'
             f'{content}</text>'
         )
