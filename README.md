@@ -27,7 +27,12 @@
 
 <div align="center">
   <img src="assets/socials/header.svg" width="100%" alt="Social links" />
-  <a href="https://www.linkedin.com/in/princess-sena-526156299/"><img src="assets/socials/linkedin.svg" width="46.36%" alt="Connect with me on LinkedIn" /></a>
-  <a href="https://github.com/prsena"><img src="assets/socials/github.svg" width="46.36%" alt="Visit my GitHub profile" /></a>
+  <a href="https://www.linkedin.com/in/princess-sena-526156299/"><img src="assets/socials/linkedin.svg" width="46.36%" alt="LinkedIn" /></a>
+  <a href="https://github.com/prsena"><img src="assets/socials/github.svg" width="46.36%" alt="GitHub" /></a>
+</div>
+
+---
+
+<div align="center">
   <img src="assets/socials/footer.svg" width="100%" alt="Session ended. Thanks for stopping by!" />
 </div>

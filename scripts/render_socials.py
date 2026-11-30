@@ -291,25 +291,11 @@ def render_footer() -> ET.Element:
         "Terminal session ended",
     )
 
-    root.append(
-        svg_element(
-            "line",
-            {
-                "x1": str(PADDING),
-                "y1": "12",
-                "x2": str(WIDTH - PADDING),
-                "y2": "12",
-                "stroke": BORDER_COLOUR,
-                "stroke-width": "1",
-            },
-        )
-    )
-
     render_text(
         root,
         "$ exit",
         x=PADDING,
-        y=39,
+        y=27,
         size=14,
         colour=ACCENT_COLOUR,
     )
@@ -318,7 +304,7 @@ def render_footer() -> ET.Element:
         root,
         "Session ended. Thanks for stopping by! ♡",
         x=PADDING,
-        y=63,
+        y=51,
         size=12,
         colour=MUTED_COLOUR,
     )
