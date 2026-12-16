@@ -1,38 +1,38 @@
 {
   "username": "prsena",
-  "updated_at": "2026-12-16T03:36:46+00:00",
+  "updated_at": "2026-12-16T18:47:26+00:00",
   "activity": {
     "stars": 0,
-    "commits": 19,
+    "commits": 20,
     "pull_requests": 0,
     "issues": 21,
-    "contributed_to": 3
+    "contributed_to": 4
   },
   "languages": [
     {
       "name": "Python",
       "bytes": 145712,
-      "percentage": 73.18
+      "percentage": 50.04
     },
     {
       "name": "TypeScript",
-      "bytes": 46206,
-      "percentage": 23.21
+      "bytes": 114892,
+      "percentage": 39.46
     },
     {
       "name": "CSS",
-      "bytes": 5060,
-      "percentage": 2.54
+      "bytes": 27368,
+      "percentage": 9.4
     },
     {
       "name": "HTML",
-      "bytes": 1542,
-      "percentage": 0.77
+      "bytes": 2028,
+      "percentage": 0.7
     },
     {
       "name": "JavaScript",
-      "bytes": 591,
-      "percentage": 0.3
+      "bytes": 1182,
+      "percentage": 0.41
     }
   ]
 }
